@@ -1,7 +1,10 @@
-name: Terraform Deployment
+name: Terraform Plan Workflow
 
 on:
   Workflow_dispatch:
+  push:              # Automatically triggers on push
+    branches:
+      - main # Only run on the main branch
 
 jobs:
   terraform:
